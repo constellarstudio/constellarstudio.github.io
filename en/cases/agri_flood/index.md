@@ -16,7 +16,6 @@ The figure below shows the fraction of anomalous pixels in parcels around Lipu V
 
 Parcels are graded Light, Moderate, Heavy or Severe by their fraction of anomalous pixels. Across the valid Wenzhou study area, about 1.2% of parcels reach Heavy or above in the event period, roughly 0.8 percentage points higher than in the natural period. The signal is relatively weak, partly because of interference from paddy field operations and partly because of unfavorable image timing: the 9 August pass came before the flood peak, and the 15 August pass came after the water had receded. Even so, the workflow still detected more strongly affected parcels around Huanghua and Hongqiao Towns.
 
-![Stacked composition of damage grades](/assets/images/agri_flood/fig_grade_stacked_en.webp)
 ![Affected parcels around Huanghua and Hongqiao Towns](/assets/images/agri_flood/result_en.webp)
 
 Supported by ground-truth data and rainfall and water-level records, this workflow could be extended to rapid agricultural insurance claims and prioritizing post-disaster field surveys, as well as flood assessment in other farming regions.
