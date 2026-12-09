@@ -259,6 +259,7 @@ nav a:hover {
 }
 
 /* Background image assignments */
+.bg-agri { background-image: url('/assets/images/case_bg/agri_flood.webp'); }
 .bg-spain { background-image: url('/assets/images/case_bg/traffic.webp'); }
 .bg-tehran { background-image: url('/assets/images/case_bg/buildingclapse.jpg'); }
 .bg-aomori { background-image: url('/assets/images/case_bg/earthquake.jpg'); }

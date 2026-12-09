@@ -9,6 +9,13 @@ title: 案例展示
 
 <div class="case-grid">
 
+<div class="case-card has-bg bg-agri">
+<span class="tag">农业保险 / 灾害评估</span>
+<h3>基于SAR幅度值变化的台风洪涝农田受灾分级</h3>
+<p>用受灾时期的幅度值变化加自然期对照，为台风洪涝后的农田进行受灾异常分级和定损。</p>
+<a href="/cn/cases/agri_flood/" class="btn">阅读更多</a>
+</div>
+
 <div class="case-card has-bg bg-tanchang">
 <span class="tag">轨道精化处理</span>
 <h3>利用EKF精化处理陆探1号轨道数据</h3>

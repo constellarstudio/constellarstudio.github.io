@@ -9,6 +9,13 @@ Explore our latest projects in remote sensing and geospatial analysis.
 
 <div class="case-grid">
 
+<div class="case-card has-bg bg-agri">
+<span class="tag">Agricultural Insurance / Damage Assessment</span>
+<h3>Grading Typhoon-Flood Farmland Damage from SAR Amplitude Changes</h3>
+<p>Using amplitude changes during the disaster period to grade anomalies and assess damage in farmland after typhoon floods.</p>
+<a href="/en/cases/agri_flood/" class="btn">Read More</a>
+</div>
+
 <div class="case-card has-bg bg-tanchang">
 <span class="tag">Orbit Refinement</span>
 <h3>Refine LuTan-1 satellite orbit using EKF</h3>
